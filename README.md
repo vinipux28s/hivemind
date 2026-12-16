@@ -13,7 +13,7 @@
 
 See HiveMind in action. Watch as the AI generates a personalized roadmap, creates quests, and verifies real-world activities using computer vision.
 
-[Watch the HiveMind demo](./demoaudiodadas.mp4)
+[Watch the HiveMind demo](./demoaudiodadas.mp4) (MP4, 3 min 51 s)
 
 ---
 
